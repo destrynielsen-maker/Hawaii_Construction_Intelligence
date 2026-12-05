@@ -1,0 +1,31 @@
+{
+  "state": "HI",
+  "issuer": "Hawaiʻi County",
+  "county": "Hawaiʻi County",
+  "attribution": "County of Hawaiʻi EPIC public permit search",
+  "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
+  "adapter": "hawaii_epic",
+  "id_field": "CaseNumber",
+  "date_field": "IssueDate",
+  "date_format": "iso",
+  "date_utc_offset_minutes": -600,
+  "window_days": 30,
+  "fields": {
+    "address": "WorksiteAddress",
+    "city": "WorksiteCity",
+    "permit_type": "CaseType",
+    "project_name": "SourceProjectName",
+    "source_status": "CaseStatus"
+  },
+  "scope": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County.",
+  "classification_field": "CaseType",
+  "classification_by_value": {
+    "Residential New Construction": "RESIDENTIAL",
+    "Non-Residential New Construction": "COMMERCIAL"
+  },
+  "excluded_ids": ["PW.B2026-003890", "PW.ENG-ROW2026-00134"],
+  "control": {
+    "id": "PW.B2026-003261",
+    "date": "2026-11-23"
+  }
+}
