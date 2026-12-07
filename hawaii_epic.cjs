@@ -149,6 +149,8 @@ async function collect(start, end) {
   }
 }
 
+module.exports = { criteriaFor, validatePage };
+
 if (require.main === module) {
   const [start, end] = process.argv.slice(2);
   collect(start, end).then(

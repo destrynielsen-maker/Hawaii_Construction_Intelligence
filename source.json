@@ -23,9 +23,53 @@
     "Residential New Construction": "RESIDENTIAL",
     "Non-Residential New Construction": "COMMERCIAL"
   },
-  "excluded_ids": ["PW.B2026-003890", "PW.ENG-ROW2026-00134"],
+  "excluded_ids": [
+    "PW.B2026-003890",
+    "PW.ENG-ROW2026-00134"
+  ],
   "control": {
     "id": "PW.B2026-003261",
     "date": "2026-11-23"
-  }
+  },
+  "additional_sources": [
+    {
+      "state": "HI",
+      "issuer": "Maui County",
+      "county": "Maui County",
+      "attribution": "County of Maui MAPPS public permit search and permit details",
+      "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
+      "adapter": "maui_mapps",
+      "id_field": "CaseNumber",
+      "date_field": "IssueDate",
+      "date_format": "iso",
+      "date_utc_offset_minutes": -600,
+      "window_days": 30,
+      "fields": {
+        "address": "Address",
+        "city": "City",
+        "permit_type": "CaseType",
+        "project_name": "ProjectName",
+        "source_status": "CaseStatus",
+        "units": "Units"
+      },
+      "classification_fallback": "SINGLE_FAMILY",
+      "scope": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers main dwellings where the card verifies Nature of Work New, Single Family Dwellings structure class and one new dwelling unit. Disaster recovery, additions, alterations, accessory dwellings and other building types are outside this scope.",
+      "controls": [
+        {
+          "id": "B2025-01222",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "B2026-00581",
+          "date": "2026-12-03"
+        }
+      ],
+      "excluded_ids": [
+        "B2026-00351",
+        "B2026-00172",
+        "B2025-00429",
+        "B2025-00401"
+      ]
+    }
+  ]
 }
