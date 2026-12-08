@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T22:39:19+00:00",
+  "generated_at": "2026-12-08T07:31:41+00:00",
   "sources": [
     {
       "state": "HI",
@@ -10,8 +10,8 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-07T22:39:19+00:00",
-      "last_successful_refresh": "2026-12-07T22:39:19+00:00",
+      "last_attempt_at": "2026-12-08T07:31:41+00:00",
+      "last_successful_refresh": "2026-12-08T07:31:41+00:00",
       "latest_official_record_date": "2026-12-07",
       "latest_collected_record_date": "2026-12-07",
       "coverage_start": "2026-11-08",
@@ -28,15 +28,15 @@
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-07T22:39:19+00:00",
-      "last_successful_refresh": "2026-12-07T22:39:19+00:00",
+      "last_attempt_at": "2026-12-08T07:31:41+00:00",
+      "last_successful_refresh": "2026-12-08T07:31:41+00:00",
       "latest_official_record_date": "2026-12-03",
       "latest_collected_record_date": "2026-12-03",
       "coverage_start": "2026-11-08",
       "coverage_end": "2026-12-07",
-      "collected_count": 2,
-      "retained_count": 2,
-      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers main dwellings where the card verifies Nature of Work New, Single Family Dwellings structure class and one new dwelling unit. Disaster recovery, additions, alterations, accessory dwellings and other building types are outside this scope."
+      "collected_count": 6,
+      "retained_count": 6,
+      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope."
     }
   ],
   "source_health": [
@@ -48,8 +48,8 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-07T22:39:19+00:00",
-      "last_successful_refresh": "2026-12-07T22:39:19+00:00",
+      "last_attempt_at": "2026-12-08T07:31:41+00:00",
+      "last_successful_refresh": "2026-12-08T07:31:41+00:00",
       "latest_official_record_date": "2026-12-07",
       "latest_collected_record_date": "2026-12-07",
       "coverage_start": "2026-11-08",
@@ -66,15 +66,15 @@
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-07T22:39:19+00:00",
-      "last_successful_refresh": "2026-12-07T22:39:19+00:00",
+      "last_attempt_at": "2026-12-08T07:31:41+00:00",
+      "last_successful_refresh": "2026-12-08T07:31:41+00:00",
       "latest_official_record_date": "2026-12-03",
       "latest_collected_record_date": "2026-12-03",
       "coverage_start": "2026-11-08",
       "coverage_end": "2026-12-07",
-      "collected_count": 2,
-      "retained_count": 2,
-      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers main dwellings where the card verifies Nature of Work New, Single Family Dwellings structure class and one new dwelling unit. Disaster recovery, additions, alterations, accessory dwellings and other building types are outside this scope."
+      "collected_count": 6,
+      "retained_count": 6,
+      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope."
     }
   ]
 }
