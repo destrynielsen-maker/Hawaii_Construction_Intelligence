@@ -18,6 +18,7 @@ class MultiIssuerTests(unittest.TestCase):
         rows = {}
         for source in sources:
             raw = {column: None for column in source['fields'].values()}
+            raw[source['classification_field']] = None
             raw.update({source['id_field']: 'P-1', source['date_field']: issue.isoformat()})
             record = collect.normalize(source, source['source_url'], raw, issue)
             rows[source['issuer']] = {record['key']: record}

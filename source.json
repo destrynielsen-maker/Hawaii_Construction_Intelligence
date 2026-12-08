@@ -52,8 +52,12 @@
         "source_status": "CaseStatus",
         "units": "Units"
       },
-      "classification_fallback": "SINGLE_FAMILY",
-      "scope": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers main dwellings where the card verifies Nature of Work New, Single Family Dwellings structure class and one new dwelling unit. Disaster recovery, additions, alterations, accessory dwellings and other building types are outside this scope.",
+      "classification_field": "Classification",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "MULTIFAMILY": "MULTIFAMILY"
+      },
+      "scope": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope.",
       "controls": [
         {
           "id": "B2025-01222",
@@ -62,10 +66,37 @@
         {
           "id": "B2026-00581",
           "date": "2026-12-03"
+        },
+        {
+          "id": "B2026-00286",
+          "date": "2026-11-24",
+          "classification": "MULTIFAMILY",
+          "units": 36
+        },
+        {
+          "id": "B2026-00287",
+          "date": "2026-11-24",
+          "classification": "MULTIFAMILY",
+          "units": 36
+        },
+        {
+          "id": "B2026-00288",
+          "date": "2026-11-24",
+          "classification": "MULTIFAMILY",
+          "units": 32
+        },
+        {
+          "id": "B2026-00289",
+          "date": "2026-11-24",
+          "classification": "MULTIFAMILY",
+          "units": 31
         }
       ],
       "excluded_ids": [
         "B2026-00351",
+        "B2026-00290",
+        "B2026-00291",
+        "B2026-00292",
         "B2026-00172",
         "B2025-00429",
         "B2025-00401"

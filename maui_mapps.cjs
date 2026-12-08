@@ -11,11 +11,12 @@ const PERMIT_NUMBER = /^B\d{4}-\d{5}$/;
 const CASE_ID = /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i;
 const ISSUE_DATE = /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?$/;
 const MAIN_DWELLING = /(?:^|[-–]\s*)MAIN DWELLING(?:\s+(?:W\s*\/\s*|WITH\s+)ATTACHED (?:GARAGE|CARPORT))?\s*$/i;
+const APARTMENT_BUILDING = /(?:^|[-–]\s*)APARTMENT (?:BUILDING|BLDG\.?)(?:\s+[A-Z0-9-]+)?(?:\s+\(LOT [A-Z0-9-]+\))?\s*$/i;
 
-function isMainDwellingCandidate(record) {
+function isBuildingCandidate(record) {
   return PERMIT_NUMBER.test(record.CaseNumber) && record.CaseType === BUILDING_TYPE &&
     record.CaseWorkclass === WORK_CLASS && record.CaseStatus === "Issued" &&
-    MAIN_DWELLING.test(record.Description ?? "");
+    (MAIN_DWELLING.test(record.Description ?? "") || APARTMENT_BUILDING.test(record.Description ?? ""));
 }
 
 function detailValue(lines, label) {
@@ -37,10 +38,21 @@ function verifyScope(record, lines) {
   if (!cardDate || cardDate[0] !== month || cardDate[1] !== day || cardDate[2] !== year) {
     throw Error("Maui public permit card did not match the search issue date for " + record.CaseNumber);
   }
-  if (!MAIN_DWELLING.test(detailValue(lines, "Description:"))) return false;
-  return detailValue(lines, "Nature of Work") === "New" &&
-    detailValue(lines, "General Structure Class") === "Single Family Dwellings" &&
-    detailValue(lines, "Number of new dwelling units with this application") === "1";
+  if (detailValue(lines, "Nature of Work") !== "New") return null;
+  const description = detailValue(lines, "Description:");
+  const structure = detailValue(lines, "General Structure Class");
+  const statedUnits = detailValue(lines, "Number of new dwelling units with this application");
+  if (MAIN_DWELLING.test(description) && MAIN_DWELLING.test(record.Description) &&
+      structure === "Single Family Dwellings" && statedUnits === "1") {
+    return { Classification: "SINGLE_FAMILY", ProjectName: "New main dwelling", Units: 1 };
+  }
+  const units = Number(statedUnits);
+  if (APARTMENT_BUILDING.test(description) && APARTMENT_BUILDING.test(record.Description) &&
+      structure === "Five or More Unit Buildings" && /^\d+$/.test(statedUnits) &&
+      Number.isSafeInteger(units) && units >= 5) {
+    return { Classification: "MULTIFAMILY", ProjectName: "New apartment building", Units: units };
+  }
+  return null;
 }
 
 function validateSearchRow(record, start, end, identities) {
@@ -127,7 +139,7 @@ async function search(context, start, end) {
       metadataForPage = validatePage(result, pageNumber, metadataForPage);
       for (const record of result.EntityResults) {
         validateSearchRow(record, start, end, identities);
-        if (isMainDwellingCandidate(record)) candidates.push(record);
+        if (isBuildingCandidate(record)) candidates.push(record);
       }
       pageNumber++;
     } while (pageNumber <= metadataForPage.pages);
@@ -149,7 +161,8 @@ async function verifyCandidate(context, record) {
     await page.getByText("More Info", { exact: true }).filter({ visible: true }).click({ timeout: 6_000 });
     await page.getByText("Nature of Work", { exact: true }).waitFor({ timeout: 12_000 });
     const lines = await guard();
-    if (!verifyScope(record, lines)) return null;
+    const scope = verifyScope(record, lines);
+    if (!scope) return null;
     return {
       CaseNumber: record.CaseNumber,
       CaseId: record.CaseId.toLowerCase(),
@@ -158,8 +171,7 @@ async function verifyCandidate(context, record) {
       CaseType: record.CaseType,
       Address: record.Address?.FullAddress ?? record.AddressDisplay ?? null,
       City: record.Address?.City ?? null,
-      ProjectName: "New main dwelling",
-      Units: 1,
+      ...scope,
     };
   } finally {
     await page.close();
@@ -182,7 +194,7 @@ async function collect(start, end) {
   }
 }
 
-module.exports = { isMainDwellingCandidate, verifyScope, validateSearchRow };
+module.exports = { isBuildingCandidate, verifyScope, validateSearchRow };
 
 if (require.main === module) {
   const [start, end] = process.argv.slice(2);
