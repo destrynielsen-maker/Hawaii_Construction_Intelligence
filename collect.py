@@ -298,8 +298,12 @@ def check_controls(config, collected, start, end):
         issue = date.fromisoformat(control["date"])
         if start <= issue <= end:
             key = f"{config['state']}:{config['issuer'].upper()}:{control['id'].upper()}"
-            if collected.get(key, {}).get("issue_date") != control["date"]:
+            record = collected.get(key, {})
+            if record.get("issue_date") != control["date"]:
                 raise RuntimeError(f"Official source control {key} did not match its issue date")
+            for field in ("classification", "units"):
+                if field in control and record.get(field) != control[field]:
+                    raise RuntimeError(f"Official source control {key} did not match its {field}")
     excluded = set(config.get("excluded_ids", []))
     if excluded.intersection(permit["permit_id"] for permit in collected.values()):
         raise RuntimeError("A source control that should be excluded passed the filter")
