@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T14:43:04+00:00",
+  "generated_at": "2026-12-09T22:40:53+00:00",
   "sources": [
     {
       "state": "HI",
@@ -10,14 +10,14 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-09T14:43:04+00:00",
-      "last_successful_refresh": "2026-12-09T14:43:04+00:00",
-      "latest_official_record_date": "2026-12-08",
-      "latest_collected_record_date": "2026-12-08",
+      "last_attempt_at": "2026-12-09T22:40:53+00:00",
+      "last_successful_refresh": "2026-12-09T22:40:53+00:00",
+      "latest_official_record_date": "2026-12-09",
+      "latest_collected_record_date": "2026-12-09",
       "coverage_start": "2026-11-10",
       "coverage_end": "2026-12-09",
-      "collected_count": 47,
-      "retained_count": 50,
+      "collected_count": 50,
+      "retained_count": 53,
       "limitation": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County."
     },
     {
@@ -26,17 +26,17 @@
       "record_kind": "building_permit",
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
-      "status": "successful",
-      "freshness": "fresh",
-      "last_attempt_at": "2026-12-09T14:43:04+00:00",
+      "status": "failed",
+      "freshness": "stale",
+      "last_attempt_at": "2026-12-09T22:40:53+00:00",
       "last_successful_refresh": "2026-12-09T14:43:04+00:00",
       "latest_official_record_date": "2026-12-03",
       "latest_collected_record_date": "2026-12-03",
       "coverage_start": "2026-11-10",
       "coverage_end": "2026-12-09",
-      "collected_count": 6,
+      "collected_count": null,
       "retained_count": 6,
-      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope."
+      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope. Latest collection failed. page.waitForResponse: Timeout 20000ms exceeded while waiting for event \"response\""
     }
   ],
   "source_health": [
@@ -48,14 +48,14 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-09T14:43:04+00:00",
-      "last_successful_refresh": "2026-12-09T14:43:04+00:00",
-      "latest_official_record_date": "2026-12-08",
-      "latest_collected_record_date": "2026-12-08",
+      "last_attempt_at": "2026-12-09T22:40:53+00:00",
+      "last_successful_refresh": "2026-12-09T22:40:53+00:00",
+      "latest_official_record_date": "2026-12-09",
+      "latest_collected_record_date": "2026-12-09",
       "coverage_start": "2026-11-10",
       "coverage_end": "2026-12-09",
-      "collected_count": 47,
-      "retained_count": 50,
+      "collected_count": 50,
+      "retained_count": 53,
       "limitation": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County."
     },
     {
@@ -64,17 +64,17 @@
       "record_kind": "building_permit",
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
-      "status": "successful",
-      "freshness": "fresh",
-      "last_attempt_at": "2026-12-09T14:43:04+00:00",
+      "status": "failed",
+      "freshness": "stale",
+      "last_attempt_at": "2026-12-09T22:40:53+00:00",
       "last_successful_refresh": "2026-12-09T14:43:04+00:00",
       "latest_official_record_date": "2026-12-03",
       "latest_collected_record_date": "2026-12-03",
       "coverage_start": "2026-11-10",
       "coverage_end": "2026-12-09",
-      "collected_count": 6,
+      "collected_count": null,
       "retained_count": 6,
-      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope."
+      "limitation": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope. Latest collection failed. page.waitForResponse: Timeout 20000ms exceeded while waiting for event \"response\""
     }
   ]
 }
