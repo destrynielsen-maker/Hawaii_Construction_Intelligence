@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T06:16:48+00:00",
+  "generated_at": "2026-12-12T14:40:45+00:00",
   "sources": [
     {
       "state": "HI",
@@ -10,13 +10,13 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-12T06:16:48+00:00",
-      "last_successful_refresh": "2026-12-12T06:16:48+00:00",
+      "last_attempt_at": "2026-12-12T14:40:45+00:00",
+      "last_successful_refresh": "2026-12-12T14:40:45+00:00",
       "latest_official_record_date": "2026-12-11",
       "latest_collected_record_date": "2026-12-11",
-      "coverage_start": "2026-11-12",
-      "coverage_end": "2026-12-11",
-      "collected_count": 53,
+      "coverage_start": "2026-11-13",
+      "coverage_end": "2026-12-12",
+      "collected_count": 51,
       "retained_count": 59,
       "limitation": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County."
     },
@@ -26,17 +26,17 @@
       "record_kind": "building_permit",
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
-      "status": "successful",
-      "freshness": "fresh",
-      "last_attempt_at": "2026-12-12T06:16:48+00:00",
+      "status": "failed",
+      "freshness": "stale",
+      "last_attempt_at": "2026-12-12T14:40:45+00:00",
       "last_successful_refresh": "2026-12-12T06:16:48+00:00",
       "latest_official_record_date": "2026-12-08",
       "latest_collected_record_date": "2026-12-08",
       "coverage_start": "2026-11-12",
       "coverage_end": "2026-12-11",
-      "collected_count": 14,
+      "collected_count": null,
       "retained_count": 14,
-      "limitation": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope."
+      "limitation": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope. Latest collection failed. locator.waitFor: Timeout 12000ms exceeded."
     }
   ],
   "source_health": [
@@ -48,13 +48,13 @@
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/search",
       "status": "successful",
       "freshness": "fresh",
-      "last_attempt_at": "2026-12-12T06:16:48+00:00",
-      "last_successful_refresh": "2026-12-12T06:16:48+00:00",
+      "last_attempt_at": "2026-12-12T14:40:45+00:00",
+      "last_successful_refresh": "2026-12-12T14:40:45+00:00",
       "latest_official_record_date": "2026-12-11",
       "latest_collected_record_date": "2026-12-11",
-      "coverage_start": "2026-11-12",
-      "coverage_end": "2026-12-11",
-      "collected_count": 53,
+      "coverage_start": "2026-11-13",
+      "coverage_end": "2026-12-12",
+      "collected_count": 51,
       "retained_count": 59,
       "limitation": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County."
     },
@@ -64,17 +64,17 @@
       "record_kind": "building_permit",
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/search",
-      "status": "successful",
-      "freshness": "fresh",
-      "last_attempt_at": "2026-12-12T06:16:48+00:00",
+      "status": "failed",
+      "freshness": "stale",
+      "last_attempt_at": "2026-12-12T14:40:45+00:00",
       "last_successful_refresh": "2026-12-12T06:16:48+00:00",
       "latest_official_record_date": "2026-12-08",
       "latest_collected_record_date": "2026-12-08",
       "coverage_start": "2026-11-12",
       "coverage_end": "2026-12-11",
-      "collected_count": 14,
+      "collected_count": null,
       "retained_count": 14,
-      "limitation": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope."
+      "limitation": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope. Latest collection failed. locator.waitFor: Timeout 12000ms exceeded."
     }
   ]
 }
