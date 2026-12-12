@@ -14,3 +14,9 @@ Maui County covers a subset of issued single-family main dwellings and apartment
 Read source health for the latest official issue date, last collection attempt, and last successful refresh. The dashboard shows issuer-level coverage. Stable identities use state, issuing jurisdiction, and the official permit number.
 
 Pull requests run read-only source checks. Production runs persist retained data and report collection failures without clearing history.
+
+## Kauaʻi County planning
+
+The separate planning reader publishes reviewed observations from [County Planning Commission records](https://www.kauai.gov/Government/Boards-and-Commissions/Planning-Commission). The intake covers selected housing and mixed-use docket entries and Subdivision Committee motions. The exports identify agenda, approved minutes and draft minutes as distinct evidence editions. Proposed lot counts describe the County packet. The dates are meeting dates.
+
+A reviewer can append verified County document editions to `data/kauai-planning-intake.json` with meeting date, official URL, PDF hash, page and case identifiers. The ordinary refresh republishes the checked-in intake. Source health records the most recent completed review and most recent included meeting date. Kauaʻi issued-building coverage continues to await an authorized source.
