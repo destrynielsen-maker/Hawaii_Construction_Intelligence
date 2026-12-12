@@ -1,4 +1,4 @@
-"""Collect verified main dwellings and apartment buildings from Maui MAPPS."""
+"""Collect verified principal dwellings, apartment buildings and office buildings from Maui MAPPS."""
 
 from datetime import date
 import json
