@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+import honolulu_planning
 import kauai_planning
 
 
@@ -386,8 +387,10 @@ def write_feeds(folder, config, rows, source):
 
 
 def publish(public, data, config, rows, health):
-    intake_path = Path(__file__).with_name("data") / "kauai-planning-intake.json"
-    planning = kauai_planning.verified_snapshot(load_json(intake_path, {}))
+    reviewed_planning = {}
+    for publisher in (kauai_planning, honolulu_planning):
+        intake_path = Path(__file__).with_name("data") / f"{publisher.EXPORT}-intake.json"
+        reviewed_planning[publisher] = publisher.verified_snapshot(load_json(intake_path, {}))
     attempted = health[0]["last_attempt_at"]
     snapshot = {
         "schema_version": 1,
@@ -412,10 +415,11 @@ def publish(public, data, config, rows, health):
     write_csv_reader(public / "data" / "source-health.csv", f"{area} source health")
     feed_config = {**config, "scope": " ".join(source["scope"] for source in configured_sources(config))}
     write_feeds(public / "feeds", feed_config, rows, health[0]["source_url"])
-    planning_path = public / "data" / kauai_planning.EXPORT
-    dump_json(planning_path.with_suffix(".json"), planning)
-    write_csv(planning_path.with_suffix(".csv"), kauai_planning.FIELDS, planning["observations"])
-    write_text(planning_path.with_suffix(".csv.html"), kauai_planning.render_reader(planning))
+    for publisher, planning in reviewed_planning.items():
+        planning_path = public / "data" / publisher.EXPORT
+        dump_json(planning_path.with_suffix(".json"), planning)
+        write_csv(planning_path.with_suffix(".csv"), publisher.FIELDS, planning["observations"])
+        write_text(planning_path.with_suffix(".csv.html"), publisher.render_reader(planning))
     dashboard = Path(__file__).with_name("dashboard.html")
     write_text(public / "index.html", dashboard.read_text(encoding="utf-8"))
     assets = dashboard.with_name("dashboard-assets")

@@ -1,0 +1,39 @@
+{
+  "issuer": "Honolulu County",
+  "reviewed_at": "2026-12-11T20:08:00-10:00",
+  "period_start": "2026-12-02",
+  "period_end": "2026-12-02",
+  "next_edition": "Check the January 2 City Council agenda and the next published regular Council housing and zoning action record.",
+  "actions": [
+    {
+      "case_id": "RES26-237",
+      "event_date": "2026-12-02",
+      "stage": "land_agreement_authorized",
+      "project_name": "1615 Ala Wai affordable rental housing",
+      "location": "1615 Ala Wai Boulevard, Honolulu, Oʻahu",
+      "summary": "The Council adopted the amended resolution 7–0 to authorize a pre-development agreement and ground lease for the proposed affordable rental housing. Execution of the agreements remains unverified.",
+      "official_evidence_url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=29791#page=196",
+      "sha256": "21799a9e5b50932bf91f88d2d9d4ad241bd6bd384c110a649860a154807c0800"
+    },
+    {
+      "case_id": "RES26-270",
+      "event_date": "2026-12-02",
+      "stage": "development_exemptions_approved",
+      "project_name": "Kūmelewai Hale teacher workforce housing",
+      "location": "95-1200 Meheula Parkway, Mililani, Oʻahu",
+      "summary": "The Council adopted the amended resolution authorizing development exemptions and fee deferrals. The proposal describes 95 apartments, including one manager unit.",
+      "official_evidence_url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=29684#page=2",
+      "sha256": "e209a9e3a496cfe80963fb168cbbd31a1770fd838d897ba36ab2ef1ec313802d"
+    },
+    {
+      "case_id": "RES26-272",
+      "event_date": "2026-12-02",
+      "stage": "commencement_deadline_extended",
+      "project_name": "Keawalau affordable rental housing",
+      "location": "Hikimoe Street near Waipahu Depot Road and Kahuallani Street, Waipahu, Oʻahu",
+      "summary": "The Council extended the commencement deadline from January 25, 2027 to January 25, 2032. The committee report records 531 proposed units and an anticipated building application in early 2027.",
+      "official_evidence_url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=29686#page=2",
+      "sha256": "48cc6abf77be208ddd8cdbef97bbf4a69860f2d6e0566c664d83183075b47062"
+    }
+  ]
+}
