@@ -34,6 +34,8 @@ jobs:
           command -v google-chrome
           npm install --ignore-scripts --no-save --package-lock=false playwright@1.62.1
       - name: Test replay and failure behavior
+        env:
+          VERIFY_HONOLULU_COUNCIL_EVIDENCE: '1'
         run: |
           python -m unittest discover -s tests -v
           node --test tests/test_maui_mapps.cjs
