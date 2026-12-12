@@ -10,13 +10,16 @@ const DENIED = new Set([401, 403, 429]);
 const PERMIT_NUMBER = /^B\d{4}-\d{5}$/;
 const CASE_ID = /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i;
 const ISSUE_DATE = /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?$/;
-const MAIN_DWELLING = /(?:^|[-–]\s*)MAIN DWELLING(?:\s+(?:W\s*\/\s*|WITH\s+)ATTACHED (?:GARAGE|CARPORT))?\s*$/i;
+const MAIN_DWELLING = /(?:^|[-–]\s*)MAIN (?:FARM )?DWELLING(?:\s+(?:W\s*\/\s*|WITH\s+)ATTACHED (?:GARAGE|CARPORT))?\s*$/i;
+const DWELLING = /(?:^|[-–]\s*)DWELLING\s*$/i;
+const OFFICE_BUILDING = /(?:^|[-–]\s*)(?:NEW )?(?:MODULAR )?OFFICE BUILDING(?:\s*\/\s*DECK)?\s*$/i;
 const APARTMENT_BUILDING = /(?:^|[-–]\s*)APARTMENT (?:BUILDING|BLDG\.?)(?:\s+[A-Z0-9-]+)?(?:\s+\(LOT [A-Z0-9-]+\))?\s*$/i;
 
 function isBuildingCandidate(record) {
   return PERMIT_NUMBER.test(record.CaseNumber) && record.CaseType === BUILDING_TYPE &&
     record.CaseWorkclass === WORK_CLASS && record.CaseStatus === "Issued" &&
-    (MAIN_DWELLING.test(record.Description ?? "") || APARTMENT_BUILDING.test(record.Description ?? ""));
+    [MAIN_DWELLING, DWELLING, APARTMENT_BUILDING, OFFICE_BUILDING]
+      .some((scope) => scope.test(record.Description ?? ""));
 }
 
 function detailValue(lines, label) {
@@ -41,13 +44,21 @@ function verifyScope(record, lines) {
   if (detailValue(lines, "Nature of Work") !== "New") return null;
   const description = detailValue(lines, "Description:");
   const structure = detailValue(lines, "General Structure Class");
+  const matches = (scope) => scope.test(description) && scope.test(record.Description);
+  if (matches(OFFICE_BUILDING) && structure === "Office, Professional and Business") {
+    return { Classification: "COMMERCIAL", ProjectName: "New office building", Units: null };
+  }
+  const singleFamily = matches(MAIN_DWELLING) || matches(DWELLING);
+  const apartment = matches(APARTMENT_BUILDING);
+  if (!singleFamily && !apartment) return null;
   const statedUnits = detailValue(lines, "Number of new dwelling units with this application");
-  if (MAIN_DWELLING.test(description) && MAIN_DWELLING.test(record.Description) &&
-      structure === "Single Family Dwellings" && statedUnits === "1") {
+  if (singleFamily && structure === "Single Family Dwellings" && statedUnits === "1" &&
+      (matches(MAIN_DWELLING) || (matches(DWELLING) &&
+        detailValue(lines, "Number of existing dwelling units on entire parcel") === "0"))) {
     return { Classification: "SINGLE_FAMILY", ProjectName: "New main dwelling", Units: 1 };
   }
   const units = Number(statedUnits);
-  if (APARTMENT_BUILDING.test(description) && APARTMENT_BUILDING.test(record.Description) &&
+  if (apartment &&
       structure === "Five or More Unit Buildings" && /^\d+$/.test(statedUnits) &&
       Number.isSafeInteger(units) && units >= 5) {
     return { Classification: "MULTIFAMILY", ProjectName: "New apartment building", Units: units };

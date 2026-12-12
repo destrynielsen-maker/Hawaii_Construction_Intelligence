@@ -34,6 +34,37 @@ test("Maui requires the public card to affirm new principal dwelling scope", () 
   assert.throws(() => verifyScope(permit, details().slice(0, 9)), /Nature of Work/);
 });
 
+test("Maui separates new single dwellings and farm dwellings from existing-parcel work or registrations", () => {
+  const dwelling = { ...permit, Description: "HOUSING DEVELOPMENT - DWELLING" };
+  const scopedDetails = (existing, work = "New") =>
+    [...details(work, "Single Family Dwellings", "1", dwelling.Description),
+      "Number of existing dwelling units on entire parcel", existing];
+  assert.equal(isBuildingCandidate(dwelling), true);
+  assert.deepEqual(verifyScope(dwelling, scopedDetails("0")), {
+    Classification: "SINGLE_FAMILY", ProjectName: "New main dwelling", Units: 1,
+  });
+  assert.equal(verifyScope(dwelling, scopedDetails("1")), null);
+  assert.equal(verifyScope(dwelling, scopedDetails("0", "Design Registration")), null);
+  const farm = { ...permit, Description: "FARM - MAIN FARM DWELLING" };
+  assert.equal(isBuildingCandidate(farm), true);
+  assert.equal(verifyScope(farm, details("New", "Single Family Dwellings", "1", farm.Description)).Units, 1);
+  assert.equal(isBuildingCandidate({ ...farm, Description: "FARM - FARM DWELLING ADD/ALT" }), false);
+});
+
+test("Maui requires an explicitly named new office building and corroborated occupancy class", () => {
+  const office = { ...permit, Description: "PROJECT - MODULAR OFFICE BUILDING/DECK" };
+  const card = (work, structure) => details(work, structure, "", office.Description).slice(0, -2);
+  assert.equal(isBuildingCandidate(office), true);
+  assert.deepEqual(verifyScope(office, card("New", "Office, Professional and Business")), {
+    Classification: "COMMERCIAL", ProjectName: "New office building", Units: null,
+  });
+  assert.equal(verifyScope(office, card("Addition/Alteration/Repair", "Office, Professional and Business")), null);
+  assert.equal(verifyScope({ ...office, Description: "PROJECT - CONTROL BUILDING #1" },
+    card("New", "Office, Professional and Business")), null);
+  assert.equal(verifyScope(office, details("New", "Other Non-Residential Buildings", "0", office.Description)), null);
+  assert.equal(isBuildingCandidate({ ...office, Description: "PROJECT - OFFICE BUILDING TENANT IMPROVEMENT" }), false);
+});
+
 test("Maui accepts a primary apartment building with corroborated class and stated units", () => {
   const apartment = { ...permit, Description: "PROJECT - APARTMENT BLDG 5 (LOT C)" };
   const apartmentDetails = (units) => details("New", "Five or More Unit Buildings", units, apartment.Description);

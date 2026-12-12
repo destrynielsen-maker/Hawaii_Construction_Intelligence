@@ -55,9 +55,10 @@
       "classification_field": "Classification",
       "classification_by_value": {
         "SINGLE_FAMILY": "SINGLE_FAMILY",
-        "MULTIFAMILY": "MULTIFAMILY"
+        "MULTIFAMILY": "MULTIFAMILY",
+        "COMMERCIAL": "COMMERCIAL"
       },
-      "scope": "Partial Maui County coverage. The official public search and permit details agree on the permit ID, explicit issue date and Issued status. Covers new main single-family dwellings and explicitly described new apartment buildings where the official card shows the Five or More Unit Buildings class and at least five stated dwelling units. Disaster recovery, additions, alterations, accessory structures and commercial buildings remain outside this scope.",
+      "scope": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope.",
       "controls": [
         {
           "id": "B2025-01222",
@@ -90,6 +91,54 @@
           "date": "2026-11-24",
           "classification": "MULTIFAMILY",
           "units": 31
+        },
+        {
+          "id": "B2026-00953",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00954",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00956",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00957",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00959",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00961",
+          "date": "2026-12-07",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2025-00712",
+          "date": "2026-12-08",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2024-03493",
+          "date": "2026-12-08",
+          "classification": "COMMERCIAL",
+          "units": null
         }
       ],
       "excluded_ids": [
@@ -99,7 +148,11 @@
         "B2026-00292",
         "B2026-00172",
         "B2025-00429",
-        "B2025-00401"
+        "B2025-00401",
+        "B2025-01861",
+        "B2025-01058",
+        "B2025-01741",
+        "B2026-00792"
       ]
     }
   ]
