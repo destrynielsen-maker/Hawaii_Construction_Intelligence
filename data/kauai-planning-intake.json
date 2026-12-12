@@ -1,0 +1,84 @@
+{
+  "issuer": "Kauaʻi County",
+  "reviewed_at": "2026-12-11T17:52:12-10:00",
+  "reports": [
+    {
+      "meeting_date": "2026-04-14",
+      "edition": "approved minutes",
+      "url": "https://www.kauai.gov/files/assets/public/v/1/boards-and-commissions/planning-commission/pc-subdivision-committee-meeting-minutes/2026-04-14-sd-minutes-approved.pdf",
+      "sha256": "4c04069f52af0eaae44a7497deb4aaaff187985cc22ebaa9e0472b60dfb27a76",
+      "cases": [
+        {
+          "case_id": "S-2025-2",
+          "stage": "extension_motion",
+          "pdf_page": 4,
+          "project_name": "Kukuiʻula Parcel Q",
+          "location": "Kōloa",
+          "summary": "Committee motion extended the preliminary subdivision deadline to April 8, 2027. The proposal consolidates three lots and resubdivides them into 20.",
+          "proposed_lots": 20
+        },
+        {
+          "case_id": "S-2023-1",
+          "stage": "final_map_motion",
+          "pdf_page": 8,
+          "project_name": "Kukuiʻula Parcel A2F2F3",
+          "location": "Kōloa",
+          "summary": "The Subdivision Committee passed the final-map motion for a proposed 31-lot subdivision. The recorded vote continues on page 9.",
+          "proposed_lots": 31
+        }
+      ]
+    },
+    {
+      "meeting_date": "2026-08-11",
+      "edition": "draft minutes",
+      "url": "https://www.kauai.gov/files/assets/public/v/2/boards-and-commissions/planning-commission/pc-subdivision-committee-meeting-minutes/2026-08-11_pc-subdivision-committee-minutes-draft.pdf",
+      "sha256": "92f1d9bace4f5163875001de3e5af64d9145021fcfe016bcd7fdd60c5a2093fc",
+      "cases": [
+        {
+          "case_id": "S-2025-2",
+          "stage": "final_map_motion",
+          "pdf_page": 24,
+          "project_name": "Kukuiʻula Parcel Q",
+          "location": "Kōloa",
+          "summary": "County-posted draft minutes report a 2–0 Subdivision Committee vote on the final-map motion. The case identifier is shown on page 22.",
+          "proposed_lots": 20
+        }
+      ]
+    },
+    {
+      "meeting_date": "2026-12-08",
+      "edition": "agenda",
+      "url": "https://www.kauai.gov/files/assets/public/v/1/boards-and-commissions/planning-commission/planning-commission-meeting-agendas/2026-12-08_pc-agenda-jahs.pdf",
+      "sha256": "1342fefce2c49f4014347d1d15e9bf984d59201ef67fd151a59125ec869796d4",
+      "cases": [
+        {
+          "case_id": "PDU-2027-2",
+          "stage": "agenda_listing",
+          "pdf_page": 5,
+          "project_name": "Hanalei Initiative workforce housing",
+          "location": "Hanalei",
+          "summary": "A headquarters, dormitory complex and a two-story single-family residence were listed for commission action at 5-5260 Kūhiō Highway.",
+          "proposed_lots": null
+        },
+        {
+          "case_id": "SMA(U)-2006-10",
+          "stage": "agenda_listing",
+          "pdf_page": 5,
+          "project_name": "Waipā Foundation campus amendment",
+          "location": "Waipā",
+          "summary": "An existing land-use permit amendment would allow an agricultural processing facility, a preschool, two dormitory complexes and related campus additions.",
+          "proposed_lots": null
+        },
+        {
+          "case_id": "S-2023-4",
+          "stage": "agenda_listing",
+          "pdf_page": 6,
+          "project_name": "Kukuiʻula Parcel J1-A",
+          "location": "Kōloa",
+          "summary": "The Subdivision Committee report lists a proposed 18-lot subdivision on tax map key (4) 2-6-023:040.",
+          "proposed_lots": 18
+        }
+      ]
+    }
+  ]
+}
