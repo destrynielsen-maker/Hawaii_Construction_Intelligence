@@ -1,8 +1,124 @@
 {
   "schema_version": 1,
   "state": "HI",
-  "generated_at": "2026-12-16T22:39:17+00:00",
+  "generated_at": "2026-12-17T08:07:58+00:00",
   "permits": [
+    {
+      "key": "HI:MAUI COUNTY:B2026-00126",
+      "state": "HI",
+      "jurisdiction": "Maui County",
+      "issuer": "Maui County",
+      "permit_number": "B2026-00126",
+      "permit_id": "B2026-00126",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-16",
+      "issued_date": "2026-12-16",
+      "issued_flag": true,
+      "classification": "MULTIFAMILY",
+      "address": "1297 N NINAU ST KIHEI HI 96753",
+      "project_name": "New apartment building",
+      "description": null,
+      "permit_type": "Building Permit - New/Addition/Alteration",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": null,
+      "units": 19,
+      "city": "KIHEI",
+      "county": "Maui County",
+      "source_name": "County of Maui MAPPS public permit search and permit details",
+      "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/ff0448c6-c4d1-46d6-81f7-5edcd6022045",
+      "first_observed_at": "2026-12-17T08:07:58+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": []
+    },
+    {
+      "key": "HI:MAUI COUNTY:B2026-00125",
+      "state": "HI",
+      "jurisdiction": "Maui County",
+      "issuer": "Maui County",
+      "permit_number": "B2026-00125",
+      "permit_id": "B2026-00125",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-16",
+      "issued_date": "2026-12-16",
+      "issued_flag": true,
+      "classification": "MULTIFAMILY",
+      "address": "1295 N NINAU ST KIHEI HI 96753",
+      "project_name": "New apartment building",
+      "description": null,
+      "permit_type": "Building Permit - New/Addition/Alteration",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": null,
+      "units": 21,
+      "city": "KIHEI",
+      "county": "Maui County",
+      "source_name": "County of Maui MAPPS public permit search and permit details",
+      "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/32af57b1-a974-473a-9da1-6e3e36dc56ba",
+      "first_observed_at": "2026-12-17T08:07:58+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": []
+    },
+    {
+      "key": "HI:MAUI COUNTY:B2024-00449",
+      "state": "HI",
+      "jurisdiction": "Maui County",
+      "issuer": "Maui County",
+      "permit_number": "B2024-00449",
+      "permit_id": "B2024-00449",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-16",
+      "issued_date": "2026-12-16",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "240 KANANI RD KIHEI HI 96753",
+      "project_name": "New main dwelling",
+      "description": null,
+      "permit_type": "Building Permit - New/Addition/Alteration",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": null,
+      "units": 1,
+      "city": "KIHEI",
+      "county": "Maui County",
+      "source_name": "County of Maui MAPPS public permit search and permit details",
+      "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/fee2651c-e5bd-4cde-8cd8-47d955c3d09c",
+      "first_observed_at": "2026-12-17T08:07:58+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": []
+    },
+    {
+      "key": "HI:HAWAIʻI COUNTY:PW.B2026-004130",
+      "state": "HI",
+      "jurisdiction": "Hawaiʻi County",
+      "issuer": "Hawaiʻi County",
+      "permit_number": "PW.B2026-004130",
+      "permit_id": "PW.B2026-004130",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-16",
+      "issued_date": "2026-12-16",
+      "issued_flag": true,
+      "classification": "SINGLE_FAMILY",
+      "address": "12-0563 OAHU ST HI",
+      "project_name": null,
+      "description": "New single-family dwelling",
+      "permit_type": "Residential New Construction",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": null,
+      "units": 1,
+      "city": null,
+      "county": "Hawaiʻi County",
+      "source_name": "County of Hawaiʻi EPIC public permit search",
+      "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/730c821c-9e26-4bcf-9855-1457ad56f123",
+      "first_observed_at": "2026-12-17T08:07:58+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": []
+    },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003929",
       "state": "HI",
@@ -15,22 +131,40 @@
       "issue_date": "2026-12-16",
       "issued_date": "2026-12-16",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-2069 33RD AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/78820632-df93-4483-92e7-b58300da0325",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003642",
@@ -44,10 +178,10 @@
       "issue_date": "2026-12-16",
       "issued_date": "2026-12-16",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3143 ALAULA ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -58,8 +192,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ef24a004-cb3c-4858-864c-bf9b16529068",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002657",
@@ -87,7 +235,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/122bfe1f-6c4e-4db5-a9a8-2a391770599b",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -102,10 +250,10 @@
       "issue_date": "2026-12-16",
       "issued_date": "2026-12-16",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "20 KUPULAU PL",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -116,7 +264,50 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1621fb97-9d80-4f17-94f7-8e0b5ea0e6b9",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "HI:HAWAIʻI COUNTY:PW.B2026-000786",
+      "state": "HI",
+      "jurisdiction": "Hawaiʻi County",
+      "issuer": "Hawaiʻi County",
+      "permit_number": "PW.B2026-000786",
+      "permit_id": "PW.B2026-000786",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issue_date": "2026-12-16",
+      "issued_date": "2026-12-16",
+      "issued_flag": true,
+      "classification": "RESIDENTIAL",
+      "address": "16-2067 LILIKOI DR",
+      "project_name": null,
+      "description": null,
+      "permit_type": "Residential New Construction",
+      "source_status": "Issued",
+      "contractor": null,
+      "valuation": null,
+      "units": null,
+      "city": null,
+      "county": "Hawaiʻi County",
+      "source_name": "County of Hawaiʻi EPIC public permit search",
+      "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/7574c3f9-9676-4005-ac12-6c8cd6643fb7",
+      "first_observed_at": "2026-12-17T08:07:58+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -145,7 +336,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/81a1e592-6c6d-412e-9a8f-8b5030ddc2ee",
       "first_observed_at": "2026-12-15T22:41:38+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -160,22 +351,40 @@
       "issue_date": "2026-12-14",
       "issued_date": "2026-12-14",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3240 ALAULA ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/82f9d9ce-3c0b-4982-a8d6-e1671d50fd1a",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003824",
@@ -203,7 +412,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/a6bdfbc9-f8c4-4dcc-b055-714cd7a1b1cf",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -232,7 +441,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/e819902b-74af-4f25-88da-e268506415c2",
       "first_observed_at": "2026-12-15T14:42:55+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -247,22 +456,40 @@
       "issue_date": "2026-12-14",
       "issued_date": "2026-12-14",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3257 PA ALII ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/19966bb7-8896-4444-aca3-969e4ebb3ee7",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003341",
@@ -276,22 +503,40 @@
       "issue_date": "2026-12-14",
       "issued_date": "2026-12-14",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1426 27TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/7aa85fc4-be99-4974-a50f-f2f810bfca62",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002016",
@@ -305,10 +550,10 @@
       "issue_date": "2026-12-14",
       "issued_date": "2026-12-14",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1852 4TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -319,8 +564,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0a653352-05b2-4000-b9dc-6e2b0c562c2c",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-000573",
@@ -337,7 +596,7 @@
       "classification": "COMMERCIAL",
       "address": "278 AINAKO AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New classroom building for Ernest Bowen De Silva Elementary School",
       "permit_type": "Non-Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -348,8 +607,18 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/64c14c5e-b9b7-444f-b94c-e7c576cd1f37",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "description": {
+              "previous_value": null,
+              "new_value": "New classroom building for Ernest Bowen De Silva Elementary School"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-004127",
@@ -392,22 +661,40 @@
       "issue_date": "2026-12-11",
       "issued_date": "2026-12-11",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1696 6TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/eb4c75b0-e724-41e9-887e-501b006b1aae",
       "first_observed_at": "2026-12-11T22:40:04+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003793",
@@ -464,7 +751,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ff8d3dc2-1438-45de-b2f1-5a67f1d27253",
       "first_observed_at": "2026-12-11T22:40:04+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -493,7 +780,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/461e2707-a477-425d-ad1a-637372d68191",
       "first_observed_at": "2026-12-10T22:41:19+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -508,22 +795,40 @@
       "issue_date": "2026-12-10",
       "issued_date": "2026-12-10",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "81-6548 MAMAKA PL HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/656c5f31-da1a-4818-a0c4-32f90085f90e",
       "first_observed_at": "2026-12-11T14:42:47+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003961",
@@ -537,22 +842,40 @@
       "issue_date": "2026-12-09",
       "issued_date": "2026-12-09",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "16-1842 UHINI ANA RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling. Work started.",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/670ef46d-e4ce-489e-adc4-a7f5d3dc7810",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling. Work started."
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003443",
@@ -580,7 +903,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/4a557b69-2493-4957-a182-980f74f7ae1c",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -609,7 +932,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/2bf20809-4a17-44d7-ad2c-65b2cde3fbf9",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -638,7 +961,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/aba85871-10c1-483f-9a22-442bc07d1ff2",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -667,7 +990,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/e2064087-a9c9-413f-a054-97b9ff6c8dc4",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -682,22 +1005,40 @@
       "issue_date": "2026-12-08",
       "issued_date": "2026-12-08",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "81-6597 HIAAIONO PL HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/132d1f24-9739-42f7-a973-b176256d2e42",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003140",
@@ -725,7 +1066,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/8f048fc3-2a7c-4df5-8fdc-eac934e2b49c",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -754,7 +1095,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/02222c57-9445-432d-8d1b-84ad7eb5e20d",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -783,7 +1124,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/dd0444a4-49dd-43e9-8aaf-bb7119a813d7",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -812,7 +1153,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/c98de9e8-ce1a-446c-b63e-5733673162bc",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -841,7 +1182,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/f7db4505-ab1f-424e-8382-d193e3bfc083",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -870,7 +1211,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/fd301fbc-4850-435d-b1fc-1fd35e51225a",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -899,7 +1240,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/2a93cb46-467a-45cf-80b6-20116b743101",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -928,7 +1269,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/f6703afb-5a28-4793-8a63-09fb11ffbf30",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -957,7 +1298,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/a1788fc5-a7de-4e2b-aa71-e6793d22375a",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -986,7 +1327,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/2d966389-d348-45ed-af9b-176294fb1a30",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1015,7 +1356,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/ea6e00fa-27c5-4e91-96f8-1c9879d836de",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1044,7 +1385,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/79a090f0-23b9-4528-bb68-662d79856319",
       "first_observed_at": "2026-12-12T00:22:43+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1059,10 +1400,10 @@
       "issue_date": "2026-12-07",
       "issued_date": "2026-12-07",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "94-6380 PELE ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1073,8 +1414,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/2c03b3a3-b2ff-4451-be5c-96a8b32a3ebd",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003175",
@@ -1088,10 +1443,10 @@
       "issue_date": "2026-12-07",
       "issued_date": "2026-12-07",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "19-4309 HAUNANI RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1102,8 +1457,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cee8039f-1e9b-4f28-bdcb-f883bab344b6",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002412",
@@ -1131,7 +1500,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/5603686a-7bb0-4aa9-926e-6070cf804233",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1146,22 +1515,40 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-2774 AKULE ST",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/8bcda155-910e-4775-82b9-e5183c2622d2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003751",
@@ -1175,10 +1562,10 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "71-1603 PUU NAPOO DR HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1189,8 +1576,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/a3637653-cbca-4985-a251-07ffb915c34d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003744",
@@ -1204,10 +1605,10 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "73-4623 KUKUKI ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1218,7 +1619,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cf6ccff4-9596-4868-a4e4-c136ac75bc93",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-08T07:31:41+00:00",
@@ -1226,6 +1627,19 @@
             "address": {
               "previous_value": "73-4621 KALOKO DR HI",
               "new_value": "73-4623 KUKUKI ST HI"
+            }
+          }
+        },
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
             }
           }
         }
@@ -1257,7 +1671,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0a006ba7-8315-42a5-b99e-f1fb2cc5e081",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1272,10 +1686,10 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "13-3327 MOKU ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1286,8 +1700,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/d1cc670f-57f3-408a-bb18-7951580b724e",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002807",
@@ -1301,10 +1729,10 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "92-1290 MAIKAI BLVD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1315,8 +1743,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/52dac23f-83d2-4a09-a720-2cd12e54dc46",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-001530",
@@ -1330,22 +1772,40 @@
       "issue_date": "2026-12-04",
       "issued_date": "2026-12-04",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "16-2073 TANGERINE DR HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/267bcf8e-c77d-40b9-a747-ed53fad8b5bb",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:MAUI COUNTY:B2026-00581",
@@ -1373,7 +1833,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/341403be-d921-4dd9-9d81-fe234775cfb4",
       "first_observed_at": "2026-12-07T03:51:34+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1388,10 +1848,10 @@
       "issue_date": "2026-12-02",
       "issued_date": "2026-12-02",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "25-82 MALUMALU ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1402,8 +1862,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/960f7a93-70ce-4f99-8c3b-ab6a2487e83a",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003543",
@@ -1431,7 +1905,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ec91f19a-9b22-4e12-881e-f2a1e70a5c92",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1460,7 +1934,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/88d67e77-9928-46da-b100-0128a14e6ce2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1475,10 +1949,10 @@
       "issue_date": "2026-12-01",
       "issued_date": "2026-12-01",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "ROAD 8  MOHO RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1489,8 +1963,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/df373632-75d3-4e60-ac42-1213bba0694a",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002336",
@@ -1504,10 +1992,10 @@
       "issue_date": "2026-12-01",
       "issued_date": "2026-12-01",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "55-458 HOEA RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1518,8 +2006,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/fb6c7f32-898b-4336-848b-51b582cf6f18",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003748",
@@ -1533,10 +2035,10 @@
       "issue_date": "2026-11-30",
       "issued_date": "2026-11-30",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1653 25TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1547,8 +2049,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/89cdf487-6c24-4fd8-99e5-d496161137e7",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003011",
@@ -1576,7 +2092,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/31559da1-c01b-4acd-9640-a3bf841fa83f",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1591,22 +2107,40 @@
       "issue_date": "2026-11-30",
       "issued_date": "2026-11-30",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3685A OLD VOLCANO RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ed14f6ba-6a45-41e5-b34b-be44bdb1b11d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2025-002646",
@@ -1634,7 +2168,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/3e1cf53e-440a-41de-b30e-0f0863cd7a44",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1663,7 +2197,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/a7d3275f-6862-48b7-9ef0-393d20741b32",
       "first_observed_at": "2026-12-08T07:31:41+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1692,7 +2226,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/e183382c-2970-45c3-8f05-6de2712c65d0",
       "first_observed_at": "2026-12-08T07:31:41+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1721,7 +2255,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/27193294-d9e9-46c5-b70e-5c2ca5b3ec0e",
       "first_observed_at": "2026-12-08T07:31:41+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1750,7 +2284,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/348472c0-9a96-4849-a7e2-e3fb65b79899",
       "first_observed_at": "2026-12-08T07:31:41+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1765,22 +2299,40 @@
       "issue_date": "2026-11-23",
       "issued_date": "2026-11-23",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "94-1796 AMEPELA RD HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/b00bb72d-9e55-4fda-8e0b-cd7a3caea963",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-000347",
@@ -1794,22 +2346,40 @@
       "issue_date": "2026-11-23",
       "issued_date": "2026-11-23",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1795 14TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1179e9f9-974d-43e3-aa33-51c7dfd54e3b",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2025-003305",
@@ -1837,7 +2407,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/3c7dfaf3-797a-445c-974d-5c0323ef27d1",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -1852,22 +2422,40 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1553 7TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
       "valuation": null,
-      "units": null,
+      "units": 1,
       "city": null,
       "county": "Hawaiʻi County",
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/b573bf8f-dd50-4ed9-8097-60c1785a6070",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            },
+            "units": {
+              "previous_value": null,
+              "new_value": 1
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003759",
@@ -1881,10 +2469,10 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3778 1ST ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1895,8 +2483,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/d67e85aa-1915-485e-b4a0-1c917e8fc14d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003677",
@@ -1910,10 +2512,10 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "2412A KINOOLE ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1924,8 +2526,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0efcbeaa-2d59-427e-8a4a-9b6066c8e918",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003321",
@@ -1939,10 +2555,10 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "82-3117 LILIKOI LN HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1953,8 +2569,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/601192da-d40c-480e-a014-60c911e239d3",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-003217",
@@ -1968,10 +2598,10 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "15-1900 13TH AVE HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -1982,8 +2612,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1bfe6c16-d68f-43f2-8a4b-353e11ef1af2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-001775",
@@ -1997,10 +2641,10 @@
       "issue_date": "2026-11-20",
       "issued_date": "2026-11-20",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "16-364 KEHAULANI ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -2011,8 +2655,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cdc52302-a288-4be3-b0fa-0b78dd41abcd",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2025-004663",
@@ -2040,7 +2698,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/72e257a6-c130-4884-bab2-9f91e4294206",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -2069,7 +2727,7 @@
       "source_name": "County of Maui MAPPS public permit search and permit details",
       "source_url": "https://mapps2.co.maui.hi.us/EnerGov_Prod/SelfService#/permit/d1b9ab22-6546-4451-aa09-71ccdde243fe",
       "first_observed_at": "2026-12-07T03:51:34+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
       "revisions": []
     },
     {
@@ -2084,10 +2742,10 @@
       "issue_date": "2026-11-18",
       "issued_date": "2026-11-18",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "16-2039 HANALE DR HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -2098,8 +2756,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/67de347c-1391-4d7a-a0a0-674ee10f8057",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002468",
@@ -2113,10 +2785,10 @@
       "issue_date": "2026-11-17",
       "issued_date": "2026-11-17",
       "issued_flag": true,
-      "classification": "RESIDENTIAL",
+      "classification": "SINGLE_FAMILY",
       "address": "11-3269 PA ALII ST HI",
       "project_name": null,
-      "description": null,
+      "description": "New single-family dwelling",
       "permit_type": "Residential New Construction",
       "source_status": "Issued",
       "contractor": null,
@@ -2127,8 +2799,22 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/eb8f5468-abc2-47a7-a8ed-6bbb6ff59fe0",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-16T22:39:17+00:00",
-      "revisions": []
+      "last_observed_at": "2026-12-17T08:07:58+00:00",
+      "revisions": [
+        {
+          "observed_at": "2026-12-17T08:07:58+00:00",
+          "fields": {
+            "classification": {
+              "previous_value": "RESIDENTIAL",
+              "new_value": "SINGLE_FAMILY"
+            },
+            "description": {
+              "previous_value": null,
+              "new_value": "New single-family dwelling"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "HI:HAWAIʻI COUNTY:PW.B2026-002633",
