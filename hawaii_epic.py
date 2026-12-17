@@ -61,7 +61,21 @@ def permit_rows(snapshot, start, end):
         scope = row.get("CaseType"), row.get("CaseWorkclass")
         if scope not in NEW_BUILDING_SCOPES or row.get("CaseStatus") not in ISSUANCE_STATUSES:
             continue
+        summary = row.get("ScopeSummary")
+        home = summary in ("New single-family dwelling", "New single-family dwelling. Work started.")
+        school = summary == "New classroom building for Ernest Bowen De Silva Elementary School"
+        if summary is not None and not (home or school):
+            raise RuntimeError("Unsupported EPIC scope summary")
+        if school and row["CaseType"] != "Non-Residential New Construction":
+            raise RuntimeError("EPIC school scope conflicts with permit type")
+        if home and row["CaseType"] != "Residential New Construction":
+            raise RuntimeError("EPIC dwelling scope conflicts with permit type")
+        units = row.get("StatedUnits")
+        if units is not None and (not home or type(units) is not int or units != 1):
+            raise RuntimeError("EPIC dwelling units conflict with verified scope")
         official_row = dict(row, IssueDate=civil_day.isoformat(),
+                            BuildingScope="Single-family dwelling" if home else row["CaseType"],
+                            ScopeSummary=summary, StatedUnits=units,
                             WorksiteAddress=row.get("WorksiteAddress"),
                             WorksiteCity=row.get("WorksiteCity"),
                             SourceProjectName=row.get("ProjectName") or row.get("CaseName"))

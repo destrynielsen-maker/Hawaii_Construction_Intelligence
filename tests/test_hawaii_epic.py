@@ -54,6 +54,29 @@ class HawaiiEPICTests(unittest.TestCase):
             with self.subTest(error=error), self.assertRaisesRegex(RuntimeError, error):
                 permit_rows({"count": count, "records": records}, START, END)
 
+    @patch("hawaii_epic.browser_snapshot")
+    def test_approved_scope_preserves_generic_history_and_second_replay(self, snapshot):
+        config = collect.load_json(collect.Path(__file__).resolve().parents[1] / "source.json", {})
+        record = row("PW.B2026-003261", 1)
+
+        def pull(current):
+            snapshot.return_value = {"count": 1, "records": [current]}
+            return collect.pull(config, START, END, collect.source_timezone(config))
+
+        old = collect.merge_history({}, pull(record), "2026-11-24")
+        revised = dict(record, ScopeSummary="New single-family dwelling", StatedUnits=1)
+        first = collect.merge_history(old, pull(revised), "2026-12-10")
+        second = collect.merge_history(first, pull(revised), "2026-12-11")
+        self.assertEqual(old.keys(), second.keys())
+        permit = next(iter(second.values()))
+        self.assertEqual(permit["classification"], "SINGLE_FAMILY")
+        self.assertEqual((permit["description"], permit["units"]), ("New single-family dwelling", 1))
+        self.assertEqual(permit["first_observed_at"], "2026-11-24")
+        self.assertEqual(len(permit["revisions"]), 1)
+        self.assertIsNone(permit["contractor"])
+        with self.assertRaisesRegex(RuntimeError, "units conflict"):
+            pull(dict(revised, StatedUnits=2))
+
     def test_zero_verified_rows_is_a_valid_snapshot(self):
         self.assertEqual(permit_rows({"count": 0, "records": []}, START, END), [])
 
