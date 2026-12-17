@@ -85,3 +85,38 @@ test("Maui rejects duplicate identities and out-of-window records before classif
   assert.throws(() => validateSearchRow(permit, "2026-12-01", "2026-12-03", identities), /repeated identity/);
   assert.throws(() => validateSearchRow(permit, "2026-12-01", "2026-12-02", identities), /out-of-window/);
 });
+
+test("Maui requires the abbreviated main dwelling with garage to pass full card checks", () => {
+  const garage = { ...permit, Description: "PROJECT - MAIN DWELLING W/ATT GARAGE" };
+  const card = (work, units, scope = garage.Description) => details(work, "Single Family Dwellings", units, scope);
+  assert.equal(isBuildingCandidate(garage), true);
+  assert.equal(verifyScope(garage, card("New", "1")).Units, 1);
+  assert.equal(verifyScope(garage, card("Design Registration", "1")), null);
+  assert.equal(verifyScope(garage, card("New", "2")), null);
+  assert.equal(verifyScope(garage, card("New", "1", "PROJECT - GARAGE")), null);
+  assert.equal(isBuildingCandidate({ ...garage, Description: garage.Description + " ADD/ALT" }), false);
+});
+
+test("EPIC recognizes only explicit dwelling scopes and withholds unrelated text", () => {
+  const { buildingScope } = require("../hawaii_epic.cjs");
+  const home = "Residential New Construction", business = "Non-Residential New Construction";
+  const scope = (Description, CaseType = home, CaseStatus = "Issued") =>
+    buildingScope({ CaseType, CaseWorkclass: CaseType, Description, CaseStatus });
+  const example = "(1-PERMIT) New 1 Story, 1-unit, Single-Family Dwelling \r\n3 bedrooms, private contact\nWater Heater: 80 gallon (Solar - Panels only on Roof)";
+  assert.deepEqual(scope(example), { ScopeSummary: "New single-family dwelling", StatedUnits: 1 });
+  assert.equal(scope("(1-PERMIT) New Single-Family Dwelling\n2 bedrooms").StatedUnits, null);
+  assert.equal(scope(example + "\nWork Started").ScopeSummary, "New single-family dwelling. Work started.");
+  assert.equal(scope(example + "\nNo work started").ScopeSummary, "New single-family dwelling");
+  assert.equal(scope(example + "\nWork Started?").ScopeSummary, "New single-family dwelling");
+  assert.deepEqual(scope(example, business), {});
+  assert.deepEqual(scope(example, home, "Applied"), {});
+  for (const text of ["New retaining walls", "New Single-Family Dwelling addition", "New 2 units, Single-Family Dwelling",
+    "Proposed ADU", "New Single-Family Dwelling\nAccessory dwelling", "Garage for New Single-Family Dwelling",
+    "New Single-Family Dwelling\nAfter-the-fact", "New Single-Family Dwelling\nFoundation only", null]) {
+    assert.deepEqual(scope(text), {});
+  }
+  const school = "New classroom building for Ernest Bowen De Silva Elementary School";
+  assert.deepEqual(scope(school, business), { ScopeSummary: school });
+  assert.deepEqual(scope(school + " - private info", business), {});
+  assert.throws(() => scope(undefined), /work description/);
+});

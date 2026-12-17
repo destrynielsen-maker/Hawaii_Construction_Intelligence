@@ -15,22 +15,21 @@
     "city": "WorksiteCity",
     "permit_type": "CaseType",
     "project_name": "SourceProjectName",
-    "source_status": "CaseStatus"
+    "source_status": "CaseStatus",
+    "description": "ScopeSummary",
+    "units": "StatedUnits"
   },
-  "scope": "Verified Residential New Construction and Non-Residential New Construction building permits from the County of Hawaiʻi EPIC public search, limited to records with an explicit issue date and a verified issuance status. Residential subtype and builder details remain unknown where the public search does not identify them. Covers Hawaiʻi County.",
-  "classification_field": "CaseType",
+  "scope": "Partial County EPIC coverage. Residential and Non-Residential New Construction are broad County categories that include ancillary work. Only an explicit new single-family dwelling scope counts as a single-family home. Units require an explicit count. Other residential permits remain unspecified. Contractor roles are unverified.",
+  "classification_field": "BuildingScope",
   "classification_by_value": {
     "Residential New Construction": "RESIDENTIAL",
-    "Non-Residential New Construction": "COMMERCIAL"
+    "Non-Residential New Construction": "COMMERCIAL",
+    "Single-family dwelling": "SINGLE_FAMILY"
   },
   "excluded_ids": [
     "PW.B2026-003890",
     "PW.ENG-ROW2026-00134"
   ],
-  "control": {
-    "id": "PW.B2026-003261",
-    "date": "2026-11-23"
-  },
   "additional_sources": [
     {
       "state": "HI",
@@ -58,7 +57,7 @@
         "MULTIFAMILY": "MULTIFAMILY",
         "COMMERCIAL": "COMMERCIAL"
       },
-      "scope": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope.",
+      "scope": "Partial Maui County coverage. The public search and permit details agree on permit ID, explicit issue date and Issued status. Collects verified New work for single-family main and main farm dwellings including attached-garage variants, a single dwelling on a parcel showing zero existing dwellings, apartment buildings in the Five or More Unit Buildings class with at least five stated new units, and explicitly documented office buildings in the Office, Professional and Business class. Design registrations, disaster recovery, additions, alterations and ancillary structures remain outside this scope.",
       "controls": [
         {
           "id": "B2025-01222",
@@ -139,6 +138,24 @@
           "date": "2026-12-08",
           "classification": "COMMERCIAL",
           "units": null
+        },
+        {
+          "id": "B2024-00449",
+          "date": "2026-12-16",
+          "classification": "SINGLE_FAMILY",
+          "units": 1
+        },
+        {
+          "id": "B2026-00125",
+          "date": "2026-12-16",
+          "classification": "MULTIFAMILY",
+          "units": 21
+        },
+        {
+          "id": "B2026-00126",
+          "date": "2026-12-16",
+          "classification": "MULTIFAMILY",
+          "units": 19
         }
       ],
       "excluded_ids": [
@@ -152,8 +169,33 @@
         "B2025-01861",
         "B2025-01058",
         "B2025-01741",
-        "B2026-00792"
+        "B2026-00792",
+        "B2026-00796"
       ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "PW.B2026-003261",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "PW.B2026-003929",
+      "date": "2026-12-16",
+      "classification": "SINGLE_FAMILY",
+      "units": 1
+    },
+    {
+      "id": "PW.B2026-003642",
+      "date": "2026-12-16",
+      "classification": "SINGLE_FAMILY",
+      "units": null
+    },
+    {
+      "id": "PW.B2026-003824",
+      "date": "2026-12-14",
+      "classification": "RESIDENTIAL",
+      "units": null
     }
   ]
 }

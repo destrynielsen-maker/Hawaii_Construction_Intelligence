@@ -12,6 +12,36 @@ const FIELDS = [
   "ModuleName", "ProjectName", "CaseName",
 ];
 
+// Only pass fixed work descriptions to the publisher. EPIC free text may
+// contain applicant names, private contacts, or unrelated permit numbers.
+function buildingScope(row) {
+  if (!["Residential New Construction", "Non-Residential New Construction"].includes(row.CaseType) ||
+      row.CaseWorkclass !== row.CaseType || !["Issued", "Completed", "Finaled"].includes(row.CaseStatus)) return {};
+  if (!Object.hasOwn(row, "Description") || (row.Description !== null && typeof row.Description !== "string")) {
+    throw Error("Official EPIC search no longer supplies the expected work description field");
+  }
+  const text = (row.Description || "").trim().replace(/^\(1[- ]PERMIT\)\s*-?\s*/i, "");
+  if (row.CaseType === "Non-Residential New Construction") {
+    if (/^New classroom building for Ernest Bowen De Silva Elementary School\.?$/i.test(text)) {
+      return { ScopeSummary: "New classroom building for Ernest Bowen De Silva Elementary School" };
+    }
+    return {};
+  }
+  // The same County class includes fences, storage, and walls. An explicit
+  // leading dwelling scope is required. Never infer units from bedrooms.
+  // A solar equipment qualifier does not limit the permit to one trade.
+  const scope = text.replace(/\(Solar - Panels only on Roof\)/gi, "");
+  if (/\b(?:adu|ohana|accessory dwelling|second dwelling|multi[- ]?family|duplex|as[- ]built|after[- ]the[- ]fact|(?:\d{2,}|[02-9]|two|multiple)[- ]units?|only|addition|alteration|repair|temporary|revision|demolition|supplement|(?:garage|foundation|electrical|plumbing) permit)\b/i.test(scope)) return {};
+  const title = text.split(/[\r\n]/, 1)[0].trim().replace(/\s+/g, " ");
+  const home = title.match(/^New (?:[12][- ]Story, )?(1[- ]unit, )?Single[- ]Family Dwelling(?:\.| [1-9]\d? bedrooms?, .*)?$/i);
+  if (!home) return {};
+  const started = text.split(/[\r\n]/).some(line => line.trim() === "Work Started");
+  return {
+    ScopeSummary: started ? "New single-family dwelling. Work started." : "New single-family dwelling",
+    StatedUnits: home[1] ? 1 : null,
+  };
+}
+
 function dateInput(value) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value || "")) throw Error("Invalid issue-date query bound");
   // The publisher returns Hawaii civil dates. HST has a fixed UTC-10 offset.
@@ -138,7 +168,7 @@ async function collect(start, end) {
           safeValues.WorksiteAddress = row.Address.FullAddress ?? row.AddressDisplay ?? null;
           safeValues.WorksiteCity = row.Address.City ?? null;
         }
-        records.push(safeValues);
+        records.push({ ...safeValues, ...buildingScope(row) });
       }
       pageNumber++;
     } while (pageNumber <= meta.pages);
@@ -149,7 +179,7 @@ async function collect(start, end) {
   }
 }
 
-module.exports = { criteriaFor, validatePage };
+module.exports = { criteriaFor, validatePage, buildingScope };
 
 if (require.main === module) {
   const [start, end] = process.argv.slice(2);
