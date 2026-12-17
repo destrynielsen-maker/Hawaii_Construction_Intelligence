@@ -120,3 +120,17 @@ test("EPIC recognizes only explicit dwelling scopes and withholds unrelated text
   assert.deepEqual(scope(school + " - private info", business), {});
   assert.throws(() => scope(undefined), /work description/);
 });
+
+test("Maui identifies one failed request without retrying or masking access denial", async () => {
+  const { awaitMaui } = require("../maui_mapps.cjs");
+  let attempts = 0;
+  const slow = async () => { attempts++; throw Error("page.evaluate: TimeoutError: signal timed out"); };
+  const guard = async () => {};
+  await assert.rejects(awaitMaui(slow(), "search page 8", guard), /timed out at search page 8/);
+  assert.equal(attempts, 1);
+  await assert.rejects(awaitMaui(Promise.reject(Error("locator.waitFor: Timeout 25000ms exceeded.")),
+    "B2024-00449 issue date", guard), /B2024-00449 issue date/);
+  await assert.rejects(awaitMaui(slow(), "search page 9", async () => { throw Error("HTTP 403"); }), /HTTP 403/);
+  await assert.rejects(awaitMaui(Promise.reject(Error("bad response")), "search", guard), /bad response/);
+  assert.equal(await awaitMaui(Promise.resolve(1), "search", guard), 1);
+});

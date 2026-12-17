@@ -97,6 +97,18 @@ function watchPage(page) {
   };
 }
 
+// Wait for the original request only. Keep the 300-second collector budget
+// and surface access refusals or incomplete pages as failures.
+async function awaitMaui(operation, stage, guard) {
+  try {
+    return await operation;
+  } catch (error) {
+    if (!/timeout|timed out/i.test(error.message || "")) throw error;
+    await guard();
+    throw Error("Maui timed out at " + stage);
+  }
+}
+
 async function search(context, start, end) {
   const page = await context.newPage();
   const guard = watchPage(page);
@@ -133,15 +145,16 @@ async function search(context, start, end) {
     let pageNumber = 1;
     do {
       const data = criteriaFor(template.Result, start, end, pageNumber);
-      const response = await page.evaluate(async ({ url, headers, data }) => {
+      const query = page.evaluate(async ({ url, headers, data }) => {
         const result = await fetch(url, {
           method: "POST",
           headers: { ...headers, Accept: "application/json", "Content-Type": "application/json;charset=UTF-8" },
           body: JSON.stringify(data),
-          signal: AbortSignal.timeout(18_000),
+          signal: AbortSignal.timeout(35_000),
         });
         return { status: result.status, result: result.status === 200 ? await result.json() : null };
       }, { url: endpoint.href, headers, data });
+      const response = await awaitMaui(query, "search page " + pageNumber, guard);
       await guard();
       if (response.status !== 200 || response.result?.Success !== true) {
         throw Error("Maui public permit search failed: HTTP " + response.status);
@@ -167,10 +180,12 @@ async function verifyCandidate(context, record) {
   try {
     const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 15_000 });
     if (response?.status() !== 200) throw Error("Maui public candidate card is unavailable");
-    await page.getByText("Issue Date:", { exact: true }).waitFor({ timeout: 12_000 });
+    await awaitMaui(page.getByText("Issue Date:", { exact: true }).waitFor({ timeout: 25_000 }),
+      record.CaseNumber + " issue date", guard);
     await guard();
     await page.getByText("More Info", { exact: true }).filter({ visible: true }).click({ timeout: 6_000 });
-    await page.getByText("Nature of Work", { exact: true }).waitFor({ timeout: 12_000 });
+    await awaitMaui(page.getByText("Nature of Work", { exact: true }).waitFor({ timeout: 25_000 }),
+      record.CaseNumber + " work description", guard);
     const lines = await guard();
     const scope = verifyScope(record, lines);
     if (!scope) return null;
@@ -205,7 +220,7 @@ async function collect(start, end) {
   }
 }
 
-module.exports = { isBuildingCandidate, verifyScope, validateSearchRow };
+module.exports = { isBuildingCandidate, verifyScope, validateSearchRow, awaitMaui };
 
 if (require.main === module) {
   const [start, end] = process.argv.slice(2);
