@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "HI",
-  "generated_at": "2026-12-17T22:39:08+00:00",
+  "generated_at": "2026-12-18T14:39:30+00:00",
   "permits": [
     {
       "key": "HI:MAUI COUNTY:B2025-01470",
@@ -58,7 +58,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/fb97dd88-409c-4b45-b2cc-b958ab27427b",
       "first_observed_at": "2026-12-17T22:39:08+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/2595560a-856b-43c6-b3e2-1264ab6392ab",
       "first_observed_at": "2026-12-17T22:39:08+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -203,7 +203,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/730c821c-9e26-4bcf-9855-1457ad56f123",
       "first_observed_at": "2026-12-17T08:07:58+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/78820632-df93-4483-92e7-b58300da0325",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -279,7 +279,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ef24a004-cb3c-4858-864c-bf9b16529068",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -322,7 +322,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/122bfe1f-6c4e-4db5-a9a8-2a391770599b",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -351,7 +351,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1621fb97-9d80-4f17-94f7-8e0b5ea0e6b9",
       "first_observed_at": "2026-12-16T22:39:17+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -394,7 +394,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/7574c3f9-9676-4005-ac12-6c8cd6643fb7",
       "first_observed_at": "2026-12-17T08:07:58+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -423,7 +423,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/81a1e592-6c6d-412e-9a8f-8b5030ddc2ee",
       "first_observed_at": "2026-12-15T22:41:38+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -452,7 +452,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/82f9d9ce-3c0b-4982-a8d6-e1671d50fd1a",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -499,7 +499,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/a6bdfbc9-f8c4-4dcc-b055-714cd7a1b1cf",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -528,7 +528,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/e819902b-74af-4f25-88da-e268506415c2",
       "first_observed_at": "2026-12-15T14:42:55+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -557,7 +557,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/19966bb7-8896-4444-aca3-969e4ebb3ee7",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -604,7 +604,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/7aa85fc4-be99-4974-a50f-f2f810bfca62",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -651,7 +651,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0a653352-05b2-4000-b9dc-6e2b0c562c2c",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -694,7 +694,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/64c14c5e-b9b7-444f-b94c-e7c576cd1f37",
       "first_observed_at": "2026-12-14T22:41:39+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -762,7 +762,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/eb4c75b0-e724-41e9-887e-501b006b1aae",
       "first_observed_at": "2026-12-11T22:40:04+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -838,7 +838,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ff8d3dc2-1438-45de-b2f1-5a67f1d27253",
       "first_observed_at": "2026-12-11T22:40:04+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -867,7 +867,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/461e2707-a477-425d-ad1a-637372d68191",
       "first_observed_at": "2026-12-10T22:41:19+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -896,7 +896,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/656c5f31-da1a-4818-a0c4-32f90085f90e",
       "first_observed_at": "2026-12-11T14:42:47+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -943,7 +943,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/670ef46d-e4ce-489e-adc4-a7f5d3dc7810",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -990,7 +990,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/4a557b69-2493-4957-a182-980f74f7ae1c",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1019,7 +1019,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/2bf20809-4a17-44d7-ad2c-65b2cde3fbf9",
       "first_observed_at": "2026-12-09T22:40:53+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1106,7 +1106,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/132d1f24-9739-42f7-a973-b176256d2e42",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1153,7 +1153,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/8f048fc3-2a7c-4df5-8fdc-eac934e2b49c",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1182,7 +1182,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/02222c57-9445-432d-8d1b-84ad7eb5e20d",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1211,7 +1211,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/dd0444a4-49dd-43e9-8aaf-bb7119a813d7",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1240,7 +1240,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/c98de9e8-ce1a-446c-b63e-5733673162bc",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1269,7 +1269,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/f7db4505-ab1f-424e-8382-d193e3bfc083",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1298,7 +1298,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/fd301fbc-4850-435d-b1fc-1fd35e51225a",
       "first_observed_at": "2026-12-08T22:39:49+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1501,7 +1501,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/2c03b3a3-b2ff-4451-be5c-96a8b32a3ebd",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1544,7 +1544,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cee8039f-1e9b-4f28-bdcb-f883bab344b6",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1587,7 +1587,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/5603686a-7bb0-4aa9-926e-6070cf804233",
       "first_observed_at": "2026-12-07T22:39:19+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1616,7 +1616,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/8bcda155-910e-4775-82b9-e5183c2622d2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1663,7 +1663,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/a3637653-cbca-4985-a251-07ffb915c34d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1706,7 +1706,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cf6ccff4-9596-4868-a4e4-c136ac75bc93",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-08T07:31:41+00:00",
@@ -1758,7 +1758,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0a006ba7-8315-42a5-b99e-f1fb2cc5e081",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -1787,7 +1787,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/d1cc670f-57f3-408a-bb18-7951580b724e",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1830,7 +1830,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/52dac23f-83d2-4a09-a720-2cd12e54dc46",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1873,7 +1873,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/267bcf8e-c77d-40b9-a747-ed53fad8b5bb",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1949,7 +1949,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/960f7a93-70ce-4f99-8c3b-ab6a2487e83a",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -1992,7 +1992,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ec91f19a-9b22-4e12-881e-f2a1e70a5c92",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -2021,7 +2021,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/88d67e77-9928-46da-b100-0128a14e6ce2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -2050,7 +2050,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/df373632-75d3-4e60-ac42-1213bba0694a",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2093,7 +2093,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/fb6c7f32-898b-4336-848b-51b582cf6f18",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2136,7 +2136,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/89cdf487-6c24-4fd8-99e5-d496161137e7",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2179,7 +2179,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/31559da1-c01b-4acd-9640-a3bf841fa83f",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -2208,7 +2208,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/ed14f6ba-6a45-41e5-b34b-be44bdb1b11d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2255,7 +2255,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/3e1cf53e-440a-41de-b30e-0f0863cd7a44",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -2400,7 +2400,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/b00bb72d-9e55-4fda-8e0b-cd7a3caea963",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2447,7 +2447,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1179e9f9-974d-43e3-aa33-51c7dfd54e3b",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2494,7 +2494,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/3c7dfaf3-797a-445c-974d-5c0323ef27d1",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
@@ -2523,7 +2523,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/b573bf8f-dd50-4ed9-8097-60c1785a6070",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2570,7 +2570,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/d67e85aa-1915-485e-b4a0-1c917e8fc14d",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2613,7 +2613,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/0efcbeaa-2d59-427e-8a4a-9b6066c8e918",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2656,7 +2656,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/601192da-d40c-480e-a014-60c911e239d3",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2699,7 +2699,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/1bfe6c16-d68f-43f2-8a4b-353e11ef1af2",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2742,7 +2742,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/cdc52302-a288-4be3-b0fa-0b78dd41abcd",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": [
         {
           "observed_at": "2026-12-17T08:07:58+00:00",
@@ -2785,7 +2785,7 @@
       "source_name": "County of Hawaiʻi EPIC public permit search",
       "source_url": "https://hawaiicountyhi-energovpub.tylerhost.net/Apps/SelfService#/permit/72e257a6-c130-4884-bab2-9f91e4294206",
       "first_observed_at": "2026-12-05T21:40:56+00:00",
-      "last_observed_at": "2026-12-17T22:39:08+00:00",
+      "last_observed_at": "2026-12-18T14:39:30+00:00",
       "revisions": []
     },
     {
